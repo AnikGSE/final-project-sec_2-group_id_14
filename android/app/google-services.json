@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "802677808164",
+    "project_id": "gemini-api-chat-project-25",
+    "storage_bucket": "gemini-api-chat-project-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802677808164:android:06aca96513ad9b87798cb1",
+        "android_client_info": {
+          "package_name": "com.example.final_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqAFON-lyl9f5c2oqYrkNqThXU4QTPQgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
